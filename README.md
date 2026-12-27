@@ -53,7 +53,7 @@ Hello! I'm a Computer Science undergraduate interested in understanding how tech
 ### 🧰 Languages and Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,mysql,git,github,vscode&perline=6" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,mysql,git,github,vscode&perline=6" />
 </p>
 
 ---
